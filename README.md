@@ -1,51 +1,16 @@
+# React + Vite
 
-An NLP and Machine Learning-based system for detecting negative comments from shopping platforms and social media, with emotional analysis and intensity classification.  Visibility: Public (recommended for your portfolio)  Topics: python machine-learning nlp sentiment-analysis text-classification scikit-learn
-# Negative Comments Analysis
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## Project Overview
-The Negative Comments Analysis System is a Machine Learning and Natural Language Processing (NLP) based application designed to identify negative comments from online platforms.
+Currently, two official plugins are available:
 
-The system focuses on two categories:
-- Shopping Platforms
-- Social Media Platforms
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Key Features
-- Negative comment detection
-- Text preprocessing
-- TF-IDF feature extraction
-- Emotion identification
-- Emotion intensity analysis
-- Machine Learning model comparison
+## React Compiler
 
-## Technologies Used
-- Python
-- Natural Language Processing (NLP)
-- Machine Learning
-- TF-IDF
-- Scikit-learn
-- Streamlit (if used for the application)
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Machine Learning Algorithms
-- Logistic Regression
-- Naive Bayes
-- XGBoost
+## Expanding the Oxlint configuration
 
-## Project Workflow
-1. User enters a comment.
-2. The system preprocesses the text.
-3. TF-IDF extracts important features.
-4. The trained model identifies negative comments.
-5. The system generates an emotional review with emotion and intensity.
-
-## Project Categories
-1. Shopping
-2. Social Media
-
-## Future Enhancements
-- Improve classification accuracy.
-- Support additional languages.
-- Enhance emotion classification.
-- Integrate real-time comment analysis.
-
-## Author
-Developed as a Machine Learning and NLP project.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.

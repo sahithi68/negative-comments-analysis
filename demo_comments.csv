@@ -1,0 +1,228 @@
+text,sentiment,emotion,intensity,issue,category,severity
+"The product quality is very bad and I am extremely disappointed.",Negative,Disappointment,High,"Product Issue",,High
+"The product arrived damaged and the delivery was 5 days late.",Negative,Disappointment,High,"Product Issue;Delivery Issue",,High
+"I waited 10 days and still have no order update. This is unacceptable.",Negative,Anger,High,"Delivery Issue;Order Issue",,High
+"Money was deducted but my order was never received.",Negative,Frustration,High,"Payment Issue;Order Issue",,Critical
+"The packaging was poor and the product did not meet my expectations.",Negative,Dissatisfaction,Medium,"Product Issue",,Medium
+"Customer support never replied after my complaint.",Negative,Frustration,Medium,"Customer Support Issue",,High
+"The product is excellent and the shipping was fast.",Non-Negative,Dissatisfaction,Low,"",,Low
+"I am happy with the quality and the delivery was timely.",Non-Negative,Dissatisfaction,Low,"",,Low
+"I received the item but it was overpriced for the quality.",Negative,Dissatisfaction,Medium,"Pricing Issue;Product Issue",,Medium
+"The payment failed twice and no refund was issued.",Negative,Frustration,High,"Payment Issue",,High
+"This is a terrible video and the content is very bad.",Negative,Disappointment,Medium,"",Bad / Negative,Medium
+"You are stupid and this is garbage.",Negative,Anger,High,"",Vulgar / Abusive,High
+"This video is promoting harmful activity and I am scared.",Negative,Sadness,High,"",High Priority / Harmful,Critical
+"The app is useless and the platform is full of spam.",Negative,Frustration,Medium,"",Bad / Negative,Medium
+"This comment is abusive and insulting to everyone here.",Negative,Anger,High,"",Vulgar / Abusive,High
+"The product is fine but the delivery took too long.",Negative,Disappointment,Medium,"Delivery Issue",,Medium
+"My order was cancelled without a reason and I lost my money.",Negative,Anger,High,"Order Issue;Payment Issue",,Critical
+"The support team ignored my complaint completely.",Negative,Frustration,Medium,"Customer Support Issue",,High
+"The item arrived late and was damaged.",Negative,Disappointment,High,"Delivery Issue;Product Issue",,High
+"This is a very bad experience and I will never buy again.",Negative,Disappointment,High,"Product Issue;Order Issue",,High
+"The price is too high for such poor quality.",Negative,Dissatisfaction,Medium,"Pricing Issue;Product Issue",,Medium
+"I am disappointed with the lost package and no refund.",Negative,Disappointment,High,"Delivery Issue;Payment Issue",,High
+"The order never arrived and I need help.",Negative,Frustration,High,"Order Issue;Delivery Issue",,High
+"The product is good, but the billing was confusing.",Negative,Frustration,Medium,"Payment Issue",,Medium
+"This is such a disgusting post and abusive language is being used.",Negative,Anger,High,"",Vulgar / Abusive,High
+"The comment is clearly insulting and hateful.",Negative,Anger,High,"",Vulgar / Abusive,High
+"This is not a harmful message and it is just criticism.",Non-Negative,Disappointment,Low,"",,Low
+"The product arrived damaged and I am extremely upset.",Negative,Disappointment,High,"Product Issue",,High
+"This is a very poor product and I am tired of waiting.",Negative,Frustration,High,"Product Issue;Delivery Issue",,High
+"Absolutely worthless product and customer service failed.",Negative,Frustration,High,"Product Issue;Customer Support Issue",,High
+"This video is great and the content is useful.",Non-Negative,Dissatisfaction,Low,"",,Low
+"I like this thoughtful post.",Non-Negative,Dissatisfaction,Low,"",,Low
+"Great video, I enjoyed the examples and learned something useful.",Non-Negative,Dissatisfaction,Low,"",,Low
+"This is a good post with thoughtful and helpful advice.",Non-Negative,Dissatisfaction,Low,"",,Low
+"Excellent content and a clear, informative presentation.",Non-Negative,Dissatisfaction,Low,"",,Low
+"I really enjoyed this interesting and entertaining video.",Non-Negative,Dissatisfaction,Low,"",,Low
+"Thanks for sharing such a helpful and positive message.",Non-Negative,Dissatisfaction,Low,"",,Low
+"This is a fantastic explanation and a well-made video.",Non-Negative,Dissatisfaction,Low,"",,Low
+"The examples were useful, clear, and easy to understand.",Non-Negative,Dissatisfaction,Low,"",,Low
+"I love this creative post and appreciate the great work.",Non-Negative,Dissatisfaction,Low,"",,Low
+"The order was delivered but the quality was disappointing.",Negative,Dissatisfaction,Medium,"Order Issue;Product Issue",,Medium
+"The app never works and I am angry.",Negative,Anger,Medium,"",Bad / Negative,Medium
+"This is not a good recommendation and the quality is poor.",Negative,Dissatisfaction,Medium,"Product Issue",,Medium
+"The delivery team is useless and the package was late.",Negative,Anger,High,"Delivery Issue",,High
+"I love the product and the quality is amazing.",Non-Negative,Dissatisfaction,Low,"",,Low
+"The support agent was rude and unhelpful.",Negative,Frustration,Medium,"Customer Support Issue",,High
+"I am sad because the product broke after one day.",Negative,Sadness,Medium,"Product Issue",,Medium
+"This is a harmful and dangerous instruction.",Negative,Sadness,High,"",High Priority / Harmful,Critical
+"My headphones stopped working after two days and the sound cuts out.",Negative,Disappointment,Medium,"Product Quality",,Medium
+"The glass arrived in pieces and the outer carton was crushed.",Negative,Frustration,High,"Damaged Product;Packaging Issue",,High
+"The courier delivered my order four days after the promised date.",Negative,Frustration,Medium,"Delivery Delay",,Medium
+"The parcel was left in the rain and the box was soaked through.",Negative,Anger,High,"Packaging Issue;Damaged Product",,High
+"I was billed twice for one order and have not received the extra charge back.",Negative,Anger,High,"Payment Issue;Refund Issue",,Critical
+"The refund request has been pending for three weeks with no update.",Negative,Frustration,High,"Refund Issue;Customer Service",,High
+"The representative ended the chat without answering my question.",Negative,Frustration,Medium,"Customer Service",,Medium
+"I ordered a blue case but received a red one instead.",Negative,Disappointment,Medium,"Wrong Product",,Medium
+"The replacement arrived with the same defect as the first item.",Negative,Frustration,High,"Return or Replacement Issue;Product Quality",,High
+"The return was rejected even though the item was unused and within the return window.",Negative,Anger,High,"Return or Replacement Issue",,High
+"The zipper broke the first time I used this bag.",Negative,Disappointment,Medium,"Product Quality",,Medium
+"The screen arrived cracked and the device cannot be used.",Negative,Frustration,High,"Damaged Product",,High
+"Tracking has not updated and the promised delivery date passed yesterday.",Negative,Frustration,Medium,"Delivery Delay",,Medium
+"The seal was open and several pieces were missing from the package.",Negative,Disappointment,High,"Packaging Issue;Damaged Product",,High
+"The checkout charged my card but the order page shows no purchase.",Negative,Anger,High,"Payment Issue",,High
+"Support promised a refund but the amount still has not reached my account.",Negative,Frustration,High,"Refund Issue;Customer Service",,High
+"I have contacted customer service twice and nobody has replied.",Negative,Frustration,Medium,"Customer Service",,High
+"The listing showed a different model from the one that was delivered.",Negative,Disappointment,Medium,"Wrong Product",,Medium
+"I asked for a replacement, but the return label never arrived.",Negative,Frustration,Medium,"Return or Replacement Issue;Customer Service",,Medium
+"The delivery was a little late, but the item is in perfect condition.",Negative,Disappointment,Low,"Delivery Delay",,Low
+"The item is not defective; it works exactly as described.",Non-Negative,Disappointment,Low,"",,Low
+"I expected the package to be bad, but everything arrived safely.",Non-Negative,Disappointment,Low,"",,Low
+"The product is decent and does what I need it to do.",Non-Negative,Disappointment,Low,"",,Low
+"The delivery took longer than usual, but it arrived before the deadline.",Non-Negative,Disappointment,Low,"",,Low
+"I am not disappointed with this purchase; the quality is solid.",Non-Negative,Disappointment,Low,"",,Low
+"This is not terrible at all, and the setup was straightforward.",Non-Negative,Disappointment,Low,"",,Low
+"I do not dislike this product; it is a good value for the price.",Non-Negative,Disappointment,Low,"",,Low
+"The packaging was simple and the item arrived in good shape.",Non-Negative,Disappointment,Low,"",,Low
+"The seller sent the right size and the fit is comfortable.",Non-Negative,Disappointment,Low,"",,Low
+"The support agent explained the return process clearly.",Non-Negative,Disappointment,Low,"",,Low
+"This post is insightful and the discussion is respectful.",Non-Negative,Disappointment,Low,"",,Low
+"The video is well researched and presents both sides fairly.",Non-Negative,Disappointment,Low,"",,Low
+"I disagree with the conclusion, but the argument is thoughtful.",Non-Negative,Disappointment,Low,"",,Low
+"The joke is edgy, but it is not directed at or threatening anyone.",Non-Negative,Disappointment,Low,"",,Low
+"That explanation was confusing and left out the main point.",Negative,Disappointment,Medium,"",Bad / Negative,Medium
+"This review is unhelpful and the advice could mislead new buyers.",Negative,Frustration,Medium,"",Bad / Negative,Medium
+"The audio is so unclear that I cannot follow the tutorial.",Negative,Frustration,Medium,"",Bad / Negative,Medium
+"You are an idiot and nobody wants you here.",Negative,Anger,High,"",Vulgar / Abusive,High
+"What a worthless creator; learn how to make a decent video.",Negative,Anger,High,"",Vulgar / Abusive,High
+"This post is revolting and its language is deeply offensive.",Negative,Anger,High,"",Vulgar / Abusive,High
+"Stop targeting this person with repeated cruel messages.",Negative,Anger,High,"",Harassment;Cyberbullying,High
+"People like you should be driven out of this community.",Negative,Anger,High,"",Hate Speech,High
+"I will find you and hurt you after school tomorrow.",Negative,Fear,High,"",Threat,Critical
+"Click this link now to claim a guaranteed prize; limited time offer.",Negative,Frustration,Medium,"",Spam,Medium
+"Repeatedly posting the same unrelated promotion is disruptive.",Negative,Frustration,Low,"",Spam,Low
+"This video is awful, but the creator does not deserve personal attacks.",Negative,Disappointment,Medium,"",Bad / Negative,Medium
+"Do not call anyone names; criticize the idea instead.",Non-Negative,Disappointment,Low,"",,Low
+"I hate the long wait, but I appreciate how kindly support handled it.",Negative,Frustration,Low,"Customer Service",,Low
+"The price is reasonable and delivery was earlier than expected.",Non-Negative,Disappointment,Low,"",,Low
+"The product looks good, although I have only used it once.",Non-Negative,Disappointment,Low,"",,Low
+"This comment contains no threat; it is a complaint about the policy.",Non-Negative,Disappointment,Low,"",,Low
+"The product is excellent, but the delivery service was dreadful.",Negative,Frustration,High,"Delivery Delay",,High
+"The video uses vulgar insults and humiliates the person being discussed.",Negative,Anger,High,"",Vulgar / Abusive,High
+"That crude language is offensive and makes the post unpleasant to watch.",Negative,Disappointment,Medium,"",Vulgar / Abusive,Medium
+"The stunt shown here is unsafe and could seriously injure a viewer.",Negative,Fear,High,"",High Priority / Harmful,Critical
+"The product works very well, but the courier left it outside in a storm.",Negative,Frustration,High,"Delivery Delay;Packaging Issue",,High
+"This is a harmless joke and nobody is being insulted or threatened.",Non-Negative,Disappointment,Low,"",,Low
+"The words in this post are vulgar and completely inappropriate for the discussion.",Negative,Disappointment,High,"",Vulgar / Abusive,High
+"This dangerous stunt could cause serious injuries if viewers copy it.",Negative,Fear,High,"",High Priority / Harmful,Critical
+"The video encourages an unsafe challenge and dismisses the risk of injury.",Negative,Fear,High,"",High Priority / Harmful,Critical
+"The parcel arrived early, carefully wrapped, and in perfect condition.",Non-Negative,Disappointment,Low,"",,Low
+"Shipping was quick and the protective packaging kept everything safe.",Non-Negative,Disappointment,Low,"",,Low
+"The purchase is not bad for the price and it works reliably.",Non-Negative,Disappointment,Low,"",,Low
+"I was worried it might fail, but the device has worked without problems.",Non-Negative,Disappointment,Low,"",,Low
+"The item is fine; I would just choose a different color next time.",Non-Negative,Disappointment,Low,"",,Low
+"Nothing is wrong with the product, though the style is not my favorite.",Non-Negative,Disappointment,Low,"",,Low
+"The quality is acceptable and the package arrived in good condition.",Non-Negative,Disappointment,Low,"",,Low
+"The comment uses vulgar language that is inappropriate for this discussion.",Negative,Disappointment,Medium,"",Vulgar or Offensive Content,Medium
+"The wording in this post is vulgar and offensive to viewers.",Negative,Disappointment,High,"",Vulgar or Offensive Content,High
+"The box arrived crushed and broken even though the seller quickly sent a replacement.",Negative,Disappointment,Medium,"Damaged Product;Return or Replacement Issue",,Medium
+"The item arrived damaged, but the replacement process was prompt and helpful.",Negative,Disappointment,Low,"Damaged Product;Return or Replacement Issue",,Low
+"These wireless headphones pair easily and have a comfortable fit.",Non-Negative,Disappointment,Low,"",,Low
+"The speaker delivers a clear sound at a comfortable volume.",Non-Negative,Disappointment,Low,"",,Low
+"This kitchen tool feels sturdy and is simple to clean.",Non-Negative,Disappointment,Low,"",,Low
+"The display is bright, and the controls are easy to learn.",Non-Negative,Disappointment,Low,"",,Low
+"The camera captures natural colors in the afternoon light.",Non-Negative,Disappointment,Low,"",,Low
+"The charger fits properly and powers my phone as expected.",Non-Negative,Disappointment,Low,"",,Low
+"The backpack is lightweight and has enough room for my laptop.",Non-Negative,Disappointment,Low,"",,Low
+"The fabric is soft, and the seams look neatly finished.",Non-Negative,Disappointment,Low,"",,Low
+"This is a practical purchase at a reasonable cost.",Non-Negative,Disappointment,Low,"",,Low
+"The replacement part fits the older model without any trouble.",Non-Negative,Disappointment,Low,"",,Low
+"The courier kept me informed and placed the parcel by the door.",Non-Negative,Disappointment,Low,"",,Low
+"The parcel was slightly delayed, but the seller sent helpful updates.",Non-Negative,Disappointment,Low,"",,Low
+"The box was plain, while the product inside was clean and undamaged.",Non-Negative,Disappointment,Low,"",,Low
+"Checkout was quick and the payment confirmation arrived immediately.",Non-Negative,Disappointment,Low,"",,Low
+"Support answered my question and shared the correct tracking page.",Non-Negative,Disappointment,Low,"",,Low
+"The store accepted my return and processed the exchange without fuss.",Non-Negative,Disappointment,Low,"",,Low
+"The refund reached my account sooner than I expected.",Non-Negative,Disappointment,Low,"",,Low
+"The package looked ordinary, but every item was packed securely.",Non-Negative,Disappointment,Low,"",,Low
+"The product works well even though the design is not my preference.",Non-Negative,Disappointment,Low,"",,Low
+"This documentary explains the subject in a thoughtful way.",Non-Negative,Disappointment,Low,"",,Low
+"I learned a lot from the examples in this presentation.",Non-Negative,Disappointment,Low,"",,Low
+"The creator makes a fair point and explains the reasoning clearly.",Non-Negative,Disappointment,Low,"",,Low
+"I do not agree with every detail, but the discussion is respectful.",Non-Negative,Disappointment,Low,"",,Low
+"The post is interesting and gives me something new to consider.",Non-Negative,Disappointment,Low,"",,Low
+"That was a clever joke, and the comments stayed friendly.",Non-Negative,Disappointment,Low,"",,Low
+"The video is relaxing, with a useful summary at the end.",Non-Negative,Disappointment,Low,"",,Low
+"The captions are accurate and make the talk easy to follow.",Non-Negative,Disappointment,Low,"",,Low
+"This channel shares helpful tips without talking down to viewers.",Non-Negative,Disappointment,Low,"",,Low
+"The post uses a rude word while discussing a novel, not attacking anyone.",Non-Negative,Disappointment,Low,"",,Low
+"There is nothing wrong with having a different opinion here.",Non-Negative,Disappointment,Low,"",,Low
+"The instructions are concise, and I found the right setting quickly.",Non-Negative,Disappointment,Low,"",,Low
+"The examples were varied and made the topic more approachable.",Non-Negative,Disappointment,Low,"",,Low
+"I enjoyed the host's calm explanation and clear pacing.",Non-Negative,Disappointment,Low,"",,Low
+"The comments offer different views without insulting one another.",Non-Negative,Disappointment,Low,"",,Low
+"The creator politely corrects an error and links to a useful source.",Non-Negative,Disappointment,Low,"",,Low
+"The livestream had a few pauses, but the overall advice was useful.",Non-Negative,Disappointment,Low,"",,Low
+"I expected the setup to be difficult, yet it was straightforward.",Non-Negative,Disappointment,Low,"",,Low
+"I am satisfied with how the seller handled my question.",Non-Negative,Disappointment,Low,"",,Low
+"The item is fine for everyday use, although another color would suit me better.",Non-Negative,Disappointment,Low,"",,Low
+"The tablet freezes during video calls and is no longer usable.",Negative,Frustration,High,"Product Quality",,High
+"A crack across the display makes the monitor flicker constantly.",Negative,Disappointment,High,"Damaged Product;Product Quality",,High
+"The charger in the box is the wrong model and does not fit my phone.",Negative,Frustration,Medium,"Wrong Product",,Medium
+"The cloth feels flimsy and the stitching has started to unravel.",Negative,Disappointment,Medium,"Product Quality",,Medium
+"You are a pathetic fool, and your channel adds nothing useful.",Negative,Anger,High,"",Insulting Comments,High
+"The item arrived broken even though the seller later sent a replacement.",Negative,Disappointment,Medium,"Damaged Product;Return or Replacement Issue",,Medium
+"The store cancelled my order and still has not returned the charge.",Negative,Anger,High,"Order Issue;Refund Issue",,Critical
+"The earbuds keep disconnecting and produce a scratchy sound.",Negative,Frustration,Medium,"Product Quality",,Medium
+"The package arrived sealed, undamaged, and earlier than promised.",Non-Negative,Disappointment,Low,"",,Low
+"Photos from the camera look crisp and natural outdoors.",Non-Negative,Disappointment,Low,"",,Low
+"The cover is adequate for daily use and protects the screen.",Non-Negative,Disappointment,Low,"",,Low
+"The correct model arrived with a handwritten thank-you card.",Non-Negative,Disappointment,Low,"",,Low
+"The audio sounded rough before I changed the settings; it is clear now.",Non-Negative,Disappointment,Low,"",,Low
+"The word vulgar appears in this dictionary explanation, not as an insult.",Non-Negative,Disappointment,Low,"",,Low
+"The product is reasonably made, though I would prefer a smaller size.",Non-Negative,Disappointment,Low,"",,Low
+"Delivery was ahead of the estimate and the carton was completely intact.",Non-Negative,Disappointment,Low,"",,Low
+"The agent showed me where to follow the refund and answered promptly.",Non-Negative,Disappointment,Low,"",,Low
+"The power cable frayed and sparks appeared near the plug.",Negative,Fear,High,"Product Quality",,High
+"My desk lamp flickers constantly and gives off a burnt smell.",Negative,Disappointment,High,"Product Quality",,High
+"The seller sent the wrong shade and has not answered my exchange request.",Negative,Frustration,Medium,"Wrong Product;Customer Service",,Medium
+"Support passed me between departments and nobody fixed the issue.",Negative,Frustration,High,"Customer Service",,High
+"The episode drags on, the cuts are sloppy, and the story is hard to follow.",Negative,Disappointment,Medium,"",Bad / Negative,Medium
+"The replacement was a different model and it still will not connect.",Negative,Frustration,High,"Return or Replacement Issue;Product Quality",,High
+"My refund has not appeared and the seller stopped replying.",Negative,Frustration,High,"Refund Issue;Customer Service",,High
+"The order confirmation never came and the account shows no purchase.",Negative,Frustration,Medium,"Order Issue",,Medium
+"The cable feels well made and stays connected during normal use.",Non-Negative,Disappointment,Low,"",,Low
+"The lamp gives a steady glow without making any noise.",Non-Negative,Disappointment,Low,"",,Low
+"The color matches my selection, and support helped me exchange the size.",Non-Negative,Disappointment,Low,"",,Low
+"The support team routed my question to the right person and followed up.",Non-Negative,Disappointment,Low,"",,Low
+"The episode moves at a good pace and the editing is clean.",Non-Negative,Disappointment,Low,"",,Low
+"The updated replacement fits correctly and resolves the earlier problem.",Non-Negative,Disappointment,Low,"",,Low
+"The refund was credited promptly and the confirmation email was clear.",Non-Negative,Disappointment,Low,"",,Low
+"Payment completed normally, and I received the receipt right away.",Non-Negative,Disappointment,Low,"",,Low
+"The order page accurately showed the item I purchased.",Non-Negative,Disappointment,Low,"",,Low
+"The package arrived open and several accessories were missing.",Negative,Frustration,Medium,"Packaging Issue",,Medium
+"The checkout took my money but never created an order.",Negative,Anger,High,"Payment Issue;Order Issue",,High
+"The order was late and the package had been left in the rain.",Negative,Frustration,High,"Delivery Delay;Packaging Issue",,High
+"The new adapter overheats and disconnects after a few minutes.",Negative,Disappointment,High,"Product Quality",,High
+"The recipe is confusing and leaves out several important steps.",Negative,Frustration,Medium,"",Bad / Negative,Medium
+"The comments keep humiliating the same person in every discussion.",Negative,Anger,High,"Cyberbullying;Harassment",,High
+"I'll track you down and make you pay for what you said.",Negative,Fear,High,"",Threats,Critical
+"The parcel showed up days after its estimated arrival date.",Negative,Frustration,Medium,"Delivery Delay",,Medium
+"My order missed the promised shipping date and arrived much later.",Negative,Disappointment,Medium,"Delivery Delay",,Medium
+"This item costs far too much for its flimsy construction.",Negative,Disappointment,Medium,"Product Quality;Pricing Issue",,Medium
+"The price is unreasonable given the cheap materials and weak finish.",Negative,Frustration,Medium,"Product Quality;Pricing Issue",,Medium
+"The right model arrived on time and matched my order confirmation.",Non-Negative,Disappointment,Low,"",,Low
+"My purchase was complete and every item was exactly what I selected.",Non-Negative,Disappointment,Low,"",,Low
+"The seller packed the correct item and added a kind thank-you note.",Non-Negative,Disappointment,Low,"",,Low
+"The device is not bad and it performs its main task reliably.",Non-Negative,Disappointment,Low,"",,Low
+"The quality is not poor; it has held up through months of use.",Non-Negative,Disappointment,Low,"",,Low
+"I would not describe this purchase as a waste; it serves me well.",Non-Negative,Disappointment,Low,"",,Low
+"The video is not terrible, and its main points are easy to follow.",Non-Negative,Disappointment,Low,"",,Low
+"I don't hate the product; it is useful for my everyday routine.",Non-Negative,Disappointment,Low,"",,Low
+"This is not a bad option for someone who needs a basic model.",Non-Negative,Disappointment,Low,"",,Low
+"Shipping was speedy and my purchase arrived in excellent condition.",Non-Negative,Disappointment,Low,"",,Low
+"The carrier delivered the parcel on time and the box was undamaged.",Non-Negative,Disappointment,Low,"",,Low
+"Everything in the shipment was packed neatly and arrived promptly.",Non-Negative,Disappointment,Low,"",,Low
+"The delivery was quick, and the protective wrapping worked well.",Non-Negative,Disappointment,Low,"",,Low
+"My order reached me early with all of its contents safely packed.",Non-Negative,Disappointment,Low,"",,Low
+"The box was in good shape and the item was ready to use.",Non-Negative,Disappointment,Low,"",,Low
+"The courier arrived on schedule and handled the parcel carefully.",Non-Negative,Disappointment,Low,"",,Low
+"The carton was torn open and the contents were scattered inside.",Negative,Frustration,Medium,"Packaging Issue;Damaged Product",,Medium
+"The shipping box was open when it arrived and one accessory was missing.",Negative,Disappointment,Medium,"Packaging Issue",,Medium
+"The store sent the right item and the order details were accurate.",Non-Negative,Disappointment,Low,"",,Low
+"My package was complete, sealed, and delivered without any damage.",Non-Negative,Disappointment,Low,"",,Low
+"The recording sounded muffled at first, but the audio is clear after setup.",Non-Negative,Disappointment,Low,"",,Low
+"The microphone sounded rough before an update fixed the issue.",Non-Negative,Disappointment,Low,"",,Low
+"A few light marks are visible, but the device works as expected.",Non-Negative,Disappointment,Low,"",,Low
+"Although it arrived with a scratch, the item works properly and suits my needs.",Non-Negative,Disappointment,Low,"",,Low

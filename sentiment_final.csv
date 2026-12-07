@@ -1,0 +1,37 @@
+text,sentiment
+"The headphones disconnect every few minutes and the microphone stopped working.",Negative
+"The battery drains overnight even when the device is switched off.",Negative
+"The chair arrived with a bent leg and cannot stand evenly.",Negative
+"The parcel was sent to the wrong address and showed up a week late.",Negative
+"My groceries were left outside in the heat and several items spoiled.",Negative
+"The payment was withdrawn twice but the order was cancelled.",Negative
+"I submitted the return form three weeks ago and have heard nothing.",Negative
+"The seller replaced my blue case with a different model and ignored me.",Negative
+"The replacement unit has the same defect and shuts down without warning.",Negative
+"Customer care closed my case without answering the question.",Negative
+"This cheaply made keyboard feels flimsy and the keys stick.",Negative
+"The documentary is dull, repetitive, and poorly explained.",Negative
+"You are a useless clown and nobody takes you seriously.",Negative
+"The comment thread is full of crude insults about her appearance.",Negative
+"They keep posting humiliating edits of the same classmate.",Negative
+"That community should be forced out and attacked.",Negative
+"I am coming to your office to smash your computer.",Negative
+"The tutorial shows an unsafe electrical repair without warning viewers.",Negative
+"The keyboard feels solid and every key responds evenly.",Non-Negative
+"The battery lasts through my full workday on one charge.",Non-Negative
+"The chair is comfortable and all of the legs sit level.",Non-Negative
+"My parcel was delivered to the correct address at the expected time.",Non-Negative
+"The groceries were packed carefully and everything was still cool.",Non-Negative
+"The payment and order confirmation both appeared correctly.",Non-Negative
+"The return form was easy to complete and support sent a helpful update.",Non-Negative
+"The seller sent the right case and included clear setup instructions.",Non-Negative
+"The replacement works as intended and fixed the earlier fault.",Non-Negative
+"Customer care answered my question and kept the case open until it was settled.",Non-Negative
+"This keyboard is basic but comfortable for everyday typing.",Non-Negative
+"The documentary is concise and explains its subject clearly.",Non-Negative
+"I disagree with the presenter, but the exchange stays polite.",Non-Negative
+"The word crude is mentioned while discussing a language rule, not directed at a person.",Non-Negative
+"I expected the repair to be difficult, but the guide made it straightforward.",Non-Negative
+"I don't dislike the fit; it feels comfortable enough for daily use.",Non-Negative
+"The device has a small mark, but all its features work normally.",Non-Negative
+"The box was plain and arrived a few hours later, but nothing was damaged.",Non-Negative

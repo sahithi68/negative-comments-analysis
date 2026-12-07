@@ -1,0 +1,37 @@
+text,sentiment
+"The smartwatch restarts whenever I try to record a workout.",Negative
+"The cable split near the connector after only a week of use.",Negative
+"The new lamp flickers and makes a buzzing sound all evening.",Negative
+"My parcel was promised on Monday but finally arrived on Friday.",Negative
+"The delivery box was soaked and the instruction booklet was ruined.",Negative
+"The checkout charged me, but the order disappeared from my account.",Negative
+"I have waited two weeks for the promised reimbursement.",Negative
+"The seller sent a different color and ignored my exchange request.",Negative
+"The replacement part arrived bent and cannot be installed.",Negative
+"Support transferred me three times without resolving anything.",Negative
+"This is a shoddy item and I regret spending money on it.",Negative
+"The show is tedious, poorly edited, and difficult to follow.",Negative
+"You are a disgusting loser and your opinion is worthless.",Negative
+"The post is full of vile insults aimed at a teenager.",Negative
+"They keep mocking her in every thread and posting humiliating photos.",Negative
+"People from that group should be attacked wherever they go.",Negative
+"I am going to track you down and make you pay.",Negative
+"The clip encourages viewers to mix chemicals in an unsafe way.",Negative
+"My new kettle heats water quickly and shuts off at the right time.",Non-Negative
+"The cable feels flexible and connected easily to my laptop.",Non-Negative
+"The lamp gives a warm, steady light and looks nice on the shelf.",Non-Negative
+"The parcel was delivered when expected and every item was included.",Non-Negative
+"The box had a small dent, but the contents are perfectly fine.",Non-Negative
+"Payment went through normally and the order confirmation arrived.",Non-Negative
+"The seller responded quickly and explained the exchange clearly.",Non-Negative
+"The refund was processed yesterday and is visible in my account.",Non-Negative
+"The correct color arrived and matches the listing photos.",Non-Negative
+"The replacement fits well and solved the original problem.",Non-Negative
+"The guide is short, clear, and easy to use.",Non-Negative
+"The series is entertaining and the editing feels polished.",Non-Negative
+"I disagree with that opinion, but the conversation is civil.",Non-Negative
+"The word awful is used here as an example in a grammar lesson.",Non-Negative
+"At first I thought the setup was terrible, but it became simple after reading the guide.",Non-Negative
+"I don't dislike the sound; it is pleasant for background music.",Non-Negative
+"This model is okay, reasonably priced, and suited to basic tasks.",Non-Negative
+"The post mentions an offensive term while explaining why it should not be used.",Non-Negative

@@ -1,0 +1,37 @@
+text,sentiment
+"The product quality is very bad and I am extremely disappointed.",Negative
+"The product arrived damaged and the delivery was five days late.",Negative
+"Worst experience ever. I will never buy this again.",Negative
+"This video is disgusting and the content is offensive.",Negative
+"I hate this product. It is a complete waste of money.",Negative
+"The product is excellent. I love it.",Non-Negative
+"The delivery was fast and the packaging was good.",Non-Negative
+"This video is amazing and very informative.",Non-Negative
+"I am happy with my purchase.",Non-Negative
+"The product is okay and works as expected.",Non-Negative
+"I thought this would be bad, but it is actually amazing.",Non-Negative
+"The product is not bad.",Non-Negative
+"The product is good, but the delivery was terrible.",Negative
+"This content is vulgar.",Negative
+"I do not hate this product.",Non-Negative
+"The refund never arrived, and support ignored my messages.",Negative
+"Packaging was neat and my order arrived earlier than expected.",Non-Negative
+"The battery stopped working after one day and I want a replacement.",Negative
+"This tutorial is clear, useful, and easy to follow.",Non-Negative
+"The service was awful even though the item itself is fine.",Negative
+"I expected a disaster, but the product works perfectly.",Non-Negative
+"Delivery was slightly late, which was inconvenient.",Negative
+"I am not unhappy with the quality; it meets my needs.",Non-Negative
+"This creator is an idiot and their content is worthless.",Negative
+"I disagree with this point, but the explanation is thoughtful.",Non-Negative
+"The payment was charged twice and the refund is still missing.",Negative
+"This app is pretty good, although the signup took a while.",Non-Negative
+"I hate waiting for support, but the agent eventually fixed it.",Negative
+"The video includes a dangerous challenge presented as if it were safe.",Negative
+"not bad at all, works as expected!",Non-Negative
+"this is soooo good, love it!!!",Non-Negative
+"delivery was sooo late and the box was crushed",Negative
+"The product is fine; I simply prefer another color.",Non-Negative
+"The package arrived broken, but the seller resolved it quickly.",Negative
+"You should be ashamed of treating customers this way.",Negative
+"The presentation is informative and the examples are excellent.",Non-Negative

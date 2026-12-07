@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+*.db
+node_modules/
+frontend/dist/
+backend/data/
+trained_models/

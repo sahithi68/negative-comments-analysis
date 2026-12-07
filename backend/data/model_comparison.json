@@ -1,0 +1,196 @@
+{
+  "source": "Kaggle: nicapotato/womens-ecommerce-clothing-reviews",
+  "shape": [
+    23486,
+    11
+  ],
+  "columns": [
+    "Unnamed: 0",
+    "Clothing ID",
+    "Age",
+    "Title",
+    "Review Text",
+    "Rating",
+    "Recommended IND",
+    "Positive Feedback Count",
+    "Division Name",
+    "Department Name",
+    "Class Name"
+  ],
+  "sample_records": [
+    {
+      "Unnamed: 0": 0,
+      "Clothing ID": 767,
+      "Age": 33,
+      "Title": "",
+      "Review Text": "Absolutely wonderful - silky and sexy and comfortable",
+      "Rating": 4,
+      "Recommended IND": 1,
+      "Positive Feedback Count": 0,
+      "Division Name": "Initmates",
+      "Department Name": "Intimate",
+      "Class Name": "Intimates"
+    },
+    {
+      "Unnamed: 0": 1,
+      "Clothing ID": 1080,
+      "Age": 34,
+      "Title": "",
+      "Review Text": "Love this dress!  it's sooo pretty.  i happened to find it in a store, and i'm glad i did bc i never would have ordered it online bc it's petite.  i bought a petite and am 5'8\".  i love the length on me- hits just a little below the knee.  would definitely be a true midi on someone who is truly petite.",
+      "Rating": 5,
+      "Recommended IND": 1,
+      "Positive Feedback Count": 4,
+      "Division Name": "General",
+      "Department Name": "Dresses",
+      "Class Name": "Dresses"
+    },
+    {
+      "Unnamed: 0": 2,
+      "Clothing ID": 1077,
+      "Age": 60,
+      "Title": "Some major design flaws",
+      "Review Text": "I had such high hopes for this dress and really wanted it to work for me. i initially ordered the petite small (my usual size) but i found this to be outrageously small. so small in fact that i could not zip it up! i reordered it in petite medium, which was just ok. overall, the top half was comfortable and fit nicely, but the bottom half had a very tight under layer and several somewhat cheap (net) over layers. imo, a major design flaw was the net over layer sewn directly into the zipper - it c",
+      "Rating": 3,
+      "Recommended IND": 0,
+      "Positive Feedback Count": 0,
+      "Division Name": "General",
+      "Department Name": "Dresses",
+      "Class Name": "Dresses"
+    },
+    {
+      "Unnamed: 0": 3,
+      "Clothing ID": 1049,
+      "Age": 50,
+      "Title": "My favorite buy!",
+      "Review Text": "I love, love, love this jumpsuit. it's fun, flirty, and fabulous! every time i wear it, i get nothing but great compliments!",
+      "Rating": 5,
+      "Recommended IND": 1,
+      "Positive Feedback Count": 0,
+      "Division Name": "General Petite",
+      "Department Name": "Bottoms",
+      "Class Name": "Pants"
+    },
+    {
+      "Unnamed: 0": 4,
+      "Clothing ID": 847,
+      "Age": 47,
+      "Title": "Flattering shirt",
+      "Review Text": "This shirt is very flattering to all due to the adjustable front tie. it is the perfect length to wear with leggings and it is sleeveless so it pairs well with any cardigan. love this shirt!!!",
+      "Rating": 5,
+      "Recommended IND": 1,
+      "Positive Feedback Count": 6,
+      "Division Name": "General",
+      "Department Name": "Tops",
+      "Class Name": "Blouses"
+    }
+  ],
+  "text_column": "Review Text",
+  "target_column": "Rating",
+  "cleaned_rows": 22633,
+  "class_distribution": {
+    "Non-Negative": 20264,
+    "Negative": 2369
+  },
+  "rating_mapping": "Ratings 1-2 are Negative; ratings 3-5 are Non-Negative.",
+  "dataset_size": 22633,
+  "test_size": 4527,
+  "test_fraction": 0.2,
+  "random_state": 42,
+  "feature_count": 50000,
+  "evaluation": "All models use the same stratified 20% holdout; TF-IDF is fit on training rows only. Precision, recall, and F1 are for the Negative class.",
+  "selection_metric": "f1_score",
+  "recommended_model": "Logistic Regression",
+  "best_model_metrics": {
+    "accuracy": 0.8843,
+    "precision": 0.4684,
+    "recall": 0.7806,
+    "f1_score": 0.5854
+  },
+  "recommendation_reason": "Automatically selected for the highest Negative-class F1, which balances finding negative reviews with avoiding false alarms.",
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8843,
+      "precision": 0.4684,
+      "recall": 0.7806,
+      "f1_score": 0.5854,
+      "confusion_matrix": [
+        [
+          3633,
+          420
+        ],
+        [
+          104,
+          370
+        ]
+      ],
+      "confusion_counts": {
+        "true_negative": 3633,
+        "false_positive": 420,
+        "false_negative": 104,
+        "true_positive": 370
+      },
+      "labels": [
+        "Non-Negative",
+        "Negative"
+      ],
+      "negative_f1": 0.5854
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.9035,
+      "precision": 0.5354,
+      "recall": 0.5907,
+      "f1_score": 0.5617,
+      "confusion_matrix": [
+        [
+          3810,
+          243
+        ],
+        [
+          194,
+          280
+        ]
+      ],
+      "confusion_counts": {
+        "true_negative": 3810,
+        "false_positive": 243,
+        "false_negative": 194,
+        "true_positive": 280
+      },
+      "labels": [
+        "Non-Negative",
+        "Negative"
+      ],
+      "negative_f1": 0.5617
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "accuracy": 0.8953,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "confusion_matrix": [
+        [
+          4053,
+          0
+        ],
+        [
+          474,
+          0
+        ]
+      ],
+      "confusion_counts": {
+        "true_negative": 4053,
+        "false_positive": 0,
+        "false_negative": 474,
+        "true_positive": 0
+      },
+      "labels": [
+        "Non-Negative",
+        "Negative"
+      ],
+      "negative_f1": 0.0
+    }
+  ]
+}

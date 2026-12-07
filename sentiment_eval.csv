@@ -1,0 +1,37 @@
+text,sentiment
+"The tablet freezes whenever I open the camera, so it is unusable.",Negative
+"My parcel turned up six days past the delivery estimate.",Negative
+"A corner of the monitor is cracked and the display flickers.",Negative
+"They charged my card twice for a single purchase.",Negative
+"I requested my money back last month and it still has not arrived.",Negative
+"The help desk has left three of my messages unanswered.",Negative
+"They shipped the wrong charger despite the order showing the correct one.",Negative
+"The advertised fabric feels flimsy and the stitching came apart.",Negative
+"The carton was open and its contents were missing.",Negative
+"The price is outrageous for such a cheaply made item.",Negative
+"This creator is a pathetic fool and should delete the channel.",Negative
+"The post contains crude, offensive language that targets a viewer.",Negative
+"They keep sending cruel messages to embarrass that student.",Negative
+"I will come to your house tonight and break your windows.",Negative
+"This clip encourages people to try a stunt that could leave them injured.",Negative
+"The tutorial is so confusing that following it wasted my afternoon.",Negative
+"The return label never came, so I cannot send the defective item back.",Negative
+"The parcel was mildly late, which was frustrating.",Negative
+"These earbuds connect quickly and sound balanced across genres.",Non-Negative
+"Everything arrived ahead of schedule in an intact carton.",Non-Negative
+"The camera takes sharp photos in daylight.",Non-Negative
+"The instructions were straightforward, and setup took less than five minutes.",Non-Negative
+"Although I expected problems, the installation went smoothly.",Non-Negative
+"I don't dislike the style; it suits my desk.",Non-Negative
+"The package arrived a day later than expected, but I was informed and had no problem.",Non-Negative
+"The lesson offers a useful overview of the topic.",Non-Negative
+"The video was fun and I enjoyed the host's examples.",Non-Negative
+"The case is adequate for daily use.",Non-Negative
+"My order was correct and the seller included a thank-you note.",Non-Negative
+"The agent explained how to track the refund and kept me updated.",Non-Negative
+"At first the audio sounded poor, but after adjusting settings it is clear.",Non-Negative
+"I wouldn't say this is bad; it is dependable for the price.",Non-Negative
+"This creator uses a vulgar term while explaining a dictionary definition.",Non-Negative
+"I disagree with the conclusion, but I appreciate the detailed sources.",Non-Negative
+"The product has a few scratches, but it works exactly as advertised.",Non-Negative
+"The price is fair, though I might choose a different color next time.",Non-Negative
